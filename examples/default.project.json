@@ -1,0 +1,9 @@
+{
+  "name": "roblox-dev-handbook-examples",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "Shared": { "$path": "src/shared" } },
+    "ServerScriptService": { "Server": { "$path": "src/server" } },
+    "ServerStorage": { "Tests": { "$path": "tests" } }
+  }
+}
